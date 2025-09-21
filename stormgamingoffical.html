@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoemGamingOffical</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Your CSS same as before (no change except buttons & social links work) */
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+    body{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);color:#fff;line-height:1.6;}
+    .container{width:90%;max-width:1200px;margin:0 auto;padding:20px;}
+    header{background:rgba(0,0,0,0.8);padding:15px 0;position:sticky;top:0;z-index:100;backdrop-filter:blur(10px);border-bottom:2px solid #00b4d8;}
+    .logo h1{font-size:28px;font-weight:700;color:#00b4d8;text-shadow:0 0 10px rgba(0,180,216,0.5);}
+    .logo span{color:#ff6b6b;}
+    .btn-download{background:linear-gradient(45deg,#00b4d8,#0077b6);color:white;padding:15px 40px;font-size:1.2rem;border-radius:30px;border:none;cursor:pointer;transition:all 0.3s ease;}
+    .btn-download:hover{transform:scale(1.05);box-shadow:0 5px 20px rgba(0,180,216,0.4);}
+    footer{background:rgba(0,0,0,0.9);padding:30px 0;text-align:center;margin-top:60px;}
+    .footer-content{display:flex;justify-content:space-between;align-items:center;}
+    .footer-logo h2{color:#00b4d8;font-size:1.8rem;}
+    .social-icons{display:flex;gap:15px;}
+    .social-icons a{color:white;font-size:1.5rem;transition:color 0.3s ease;}
+    .social-icons a:hover{color:#00b4d8;}
+    .copyright{margin-top:20px;color:#caf0f8;font-size:0.9rem;}
+    .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:1000;align-items:center;justify-content:center;}
+    .modal-content{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);padding:30px;border-radius:15px;width:90%;max-width:500px;box-shadow:0 5px 25px rgba(0,0,0,0.5);position:relative;}
+    .close-btn{position:absolute;top:15px;right:15px;font-size:1.5rem;color:#ff6b6b;cursor:pointer;}
+    .close-btn:hover{color:#ff0000;}
+    .modal h2{text-align:center;margin-bottom:20px;color:#00b4d8;}
+    .form-btn{width:100%;padding:12px;margin-bottom:10px;background:#00b4d8;color:white;border:none;border-radius:8px;cursor:pointer;font-size:1.1rem;}
+    .form-btn:hover{background:#0077b6;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Storm<span>Gaming</span></h1>
+    </div>
+  </header>
+  
+  <!-- Features Section -->
+<section class="features">
+  <!-- Card 1 -->
+  <div class="feature-card">
+    <div class="feature-icon">
+      <i class="fas fa-gamepad"></i>
+    </div>
+    <h3>100+ Games</h3>
+    <p>Massive collection of games <br> across all genres</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="feature-card">
+    <div class="feature-icon">
+      <i class="fas fa-trophy"></i>
+    </div>
+    <h3>Win Prizes</h3>
+    <p>Compete in tournaments and <br> win amazing prizes</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="feature-card">
+    <div class="feature-icon">
+      <i class="fas fa-users"></i>
+    </div>
+    <h3>Community</h3>
+    <p>Join our growing community <br> of gamers</p>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  padding: 50px 20px;
+}
+
+.feature-card {
+  background: #1a1a2e;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 280px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,180,216,0.4);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #00b4d8;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  color: #90e0ef;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #caf0f8;
+  font-size: 1rem;
+}
+</style>
+
+<!-- Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <!-- Download Section -->
+  <section class="download-section">
+    <div class="container">
+      <button class="btn-download" onclick="openModal('downloadModal')">Explore Games</button>
+    </div>
+  </section>
+
+ <!-- Footer -->
+<footer>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/share/1EzsYarZVp/" traget="_bkock"><i class="fab fa-facebook"></i></a>
+    <a href="https://x.com/StormGaming96" traget="_bkock"><i class="fab fa-twitter"></i></a>
+    <a href="https://youtube.com/@stormgaming_8006" traget="_block"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.instagram.com/stormgaming8006" traget="_bkock"><i class="fab fa-instagram"></i></a>
+    <a href="https://discord.gg/hh8NbtcVgZ" traget="_block"><i class="fab fa-discord"></i></a>
+  </div>
+  <p>© 2025 GameHub. All rights reserved.</p>
+</footer>
+
+<!-- CSS -->
+<style>
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  color: #90e0ef;
+  font-size: 14px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #00b4d8;
+}
+</style>
+
+<!-- Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <!-- Download Modal -->
+  <div id="downloadModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('downloadModal')">&times;</span>
+      <div class="form-group">
+        <!-- Android -->
+        <a href="https://stormgaming-download.netlify.app" target="_blank">
+          <button class="form-btn" style="background: #008000;">
+            <i class="fab fa-android"></i>Android
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(modalId) {
+      document.getElementById(modalId).style.display = 'flex';
+    }
+    function closeModal(modalId) {
+      document.getElementById(modalId).style.display = 'none';
+    }
+    window.onclick = function(event) {
+      const modals = document.getElementsByClassName('modal');
+      for (let i = 0; i < modals.length; i++) {
+        if (event.target == modals[i]) {
+          modals[i].style.display = 'none';
+        }
+      }
+    }
+  </script>
+</body>
+</html>
